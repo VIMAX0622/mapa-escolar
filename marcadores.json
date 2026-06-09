@@ -1,0 +1,81 @@
+[
+  {
+    "nombre": "Entrada Principal",
+    "descripcion": "Acceso principal a la escuela",
+    "lat": 16.321216,
+    "lng": -91.988886,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": "cancha 1",
+    "descripcion": "zona recreativa",
+    "lat": 16.321270,
+    "lng": -91.990067,
+    "imagen": "salon6d.jpg"
+  },
+
+  {
+    "nombre": "sala de maestros",
+    "descripcion": "punto de reunion de maestros",
+    "lat": 16.321376,
+    "lng": -91.989340,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": "Domo",
+    "descripcion": "zona recreativa",
+    "lat": 16.321524,
+    "lng": -91.989507,
+    "imagen": "salon6d.jpg"
+  },
+
+  {
+    "nombre": "direccion",
+    "descripcion": "...",
+    "lat": 16.320988,
+    "lng": -91.989260,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": "campo",
+    "descripcion": "zona del fut",
+    "lat": 16.321068,
+    "lng": -91.990501,
+    "imagen": "salon6d.jpg"
+  }, 
+  
+  {
+    "nombre": "auditorio escolar",
+    "descripcion": "zona de juntas escolares y eventos ",
+    "lat": 16.321096,
+    "lng": -91.989633,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": " Sexto D el mejor salon del mundo",
+    "descripcion": "Grupo de sexto semestre",
+    "lat": 16.320783,
+    "lng": -91.989639,
+    "imagen": "salon6d.jpg"
+  },
+
+  {
+    "nombre": "punto reunion en caso de emergencia",
+    "descripcion": "en caso de sismos",
+    "lat": 16.321455,
+    "lng": -91.988869,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": "Salida (vehicular)",
+    "descripcion": "salida de maestros en carro",
+    "lat": 16.320671,
+    "lng": -91.989434,
+    "imagen": "salon6d.jpg"
+  }
+]
