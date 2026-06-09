@@ -34,8 +34,8 @@
   {
     "nombre": "direccion",
     "descripcion": "...",
-    "lat": 16.320988,
-    "lng": -91.989260,
+    "lat": 16.320973,
+    "lng": -91.989250,
     "imagen": "entrada.jpg"
   },
 
@@ -77,5 +77,93 @@
     "lat": 16.320671,
     "lng": -91.989434,
     "imagen": "salon6d.jpg"
+  },
+  {
+    "nombre": "-01:6D",
+    "descripcion": "X",
+    "lat": 16.320699,
+    "lng": -91.989601,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": "-01:6D",
+    "descripcion": "X",
+    "lat": 16.320749,
+    "lng": -91.989726,
+    "imagen": "salon6d.jpg"
+  },
+
+  {
+    "nombre": "-01:6D",
+    "descripcion": "X",
+    "lat": 16.320650,
+    "lng": -91.989840,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": "-02:4B",
+    "descripcion": "Y",
+    "lat": 16.320878,
+    "lng": -91.989666,
+    "imagen": "salon6d.jpg"
+  },
+
+  {
+    "nombre": "-03:6B",
+    "descripcion": "Z",
+    "lat": 16.321327,
+    "lng": -91.989523,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": "-03:6B",
+    "descripcion": "Z",
+    "lat": 16.321213,
+    "lng": -91.989647,
+    "imagen": "salon6d.jpg"
+  }, 
+  
+  {
+    "nombre": "-04:BIBLIOTECA",
+    "descripcion": "T",
+    "lat": 16.321109,
+    "lng": -91.989265,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": " BLIBLIOTECA",
+    "descripcion": "R",
+    "lat": 16.321162,
+    "lng": -91.989181,
+    "imagen": "salon6d.jpg"
+  },
+
+  {
+    "nombre": "-05:6F",
+    "descripcion": "F",
+    "lat": 16.321265,
+    "lng": -91.989865,
+    "imagen": "entrada.jpg"
+  },
+
+  {
+    "nombre": "-06:4E",
+    "descripcion": "W",
+    "lat": 16.321634,
+    "lng": -91.988986,
+    "imagen": "salon6d.jpg"
+  },
+ 
+  {
+    "nombre": "-07:4A",
+    "descripcion": "O",
+    "lat": 16.321616,
+    "lng": -91.988672,
+    "imagen": "salon6d.jpg"
   }
+  
 ]
